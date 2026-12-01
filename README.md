@@ -4,7 +4,7 @@ The official JavaScript client SDK for [EventSourcingDB](https://www.eventfounda
 
 The complete documentation of this client SDK, including preconditions, EventQL, observing events, handling errors, Testcontainers, and upgrading, is available at **[https://www.eventfoundation.io/docs/eventsourcingdb/sdks/javascript](https://www.eventfoundation.io/docs/eventsourcingdb/sdks/javascript)**.
 
-To hear about updates and security vulnerabilities, subscribe to the [EventSourcingDB Newsletter](https://www.eventsourcingdb.io/newsletter).
+**Stay informed:** To hear about updates and security vulnerabilities, subscribe to the [EventSourcingDB Newsletter](https://www.eventsourcingdb.io/newsletter).
 
 ## Getting Started
 
