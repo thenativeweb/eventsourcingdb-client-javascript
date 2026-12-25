@@ -1,6 +1,6 @@
 {
   "name": "eventsourcingdb",
-  "version": "2.3.4",
+  "version": "2.3.5",
   "description": "The official JavaScript client SDK for EventSourcingDB.",
   "author": {
     "name": "the native web GmbH",
@@ -18,14 +18,14 @@
     "dist"
   ],
   "dependencies": {
-    "testcontainers": "12.2.2"
+    "testcontainers": "12.2.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "26.6.12",
     "get-port": "7.2.0",
-    "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
   },
   "scripts": {
     "analyze": "npx tsc --noEmit && npx biome check --error-on-warnings .",
