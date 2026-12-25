@@ -1,3 +1,3 @@
 # Carries the Node.js version for Dependabot, which cannot raise .nvmrc on its
 # own. Nothing builds this image; keep it equal to .nvmrc.
-FROM node:26.14.0-alpine
+FROM node:26.15.1-alpine
